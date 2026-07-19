@@ -1,0 +1,23 @@
+# 本地配置文件（包含真实凭证）
+.env
+wechat_credentials.env
+digital_ruins_credentials.env
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志
+*.log

@@ -1,0 +1,12 @@
+{
+  "layout": {
+    "primary_color": "#BF5E1C",
+    "body_font_size": "16px",
+    "body_color": "#333333",
+    "side_padding": "12px",
+    "paragraph_spacing": "24px",
+    "line_height": "1.8",
+    "use_dividers": false,
+    "footer_image": ""
+  }
+}
